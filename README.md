@@ -56,9 +56,7 @@ src/pages/blog/
 예:
 
 ```text
-src/pages/blog/001-project-start.md
-src/pages/blog/002-github-cloudflare-blog.md
-src/pages/blog/003-oci-setup.md
+src/pages/blog/001-game-db-ux-research.md
 ```
 
 글 상단에는 다음과 같이 정보를 작성합니다.
